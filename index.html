@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Café Aurora - Café de especialidad, postres artesanales y un buen lugar para quedarse." />
+  <title>Café Aurora | Café de especialidad</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header" id="inicio">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">☕ Café Aurora</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">🌙</button></li>
+      </ul>
+    </nav>
+
+    <div class="hero container">
+      <h1>Cada taza, <span>un nuevo amanecer</span></h1>
+      <p>Café de especialidad tostado artesanalmente, postres caseros y un espacio pensado para ti.</p>
+      <a href="#menu" class="btn">Ver menú</a>
+      <p class="hero__status" id="openStatus"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container" id="nosotros">
+      <h2 class="section__title">Nosotros</h2>
+      <div class="features">
+        <article class="feature reveal">
+          <span class="feature__icon">🌱</span>
+          <h3>Origen local</h3>
+          <p>Trabajamos directamente con productores de café de las montañas andinas.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="feature__icon">🔥</span>
+          <h3>Tostado artesanal</h3>
+          <p>Tostamos en pequeños lotes cada semana para garantizar frescura y sabor.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="feature__icon">🥐</span>
+          <h3>Hecho en casa</h3>
+          <p>Nuestros postres y panes se preparan cada mañana en nuestra cocina.</p>
+        </article>
+      </div>
+      <div class="stats">
+        <div><strong class="counter" data-target="12">0</strong><span>Años abiertos</span></div>
+        <div><strong class="counter" data-target="35000">0</strong><span>Tazas al año</span></div>
+        <div><strong class="counter" data-target="18">0</strong><span>Productores aliados</span></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="menu">
+      <div class="container">
+        <h2 class="section__title">Nuestro menú</h2>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="caliente">Calientes</button>
+          <button class="filter" data-filter="frio">Fríos</button>
+          <button class="filter" data-filter="postre">Postres</button>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="contacto">
+      <h2 class="section__title">Contacto</h2>
+      <div class="contact">
+        <div class="contact__info">
+          <p>📍 Av. Principal 123, Centro</p>
+          <p>🕗 Lunes a sábado: 7:00 – 20:00</p>
+          <p>📞 +58 412 000 0000</p>
+          <p>✉️ hola@cafeaurora.com</p>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <label>Nombre
+            <input type="text" name="nombre" required />
+          </label>
+          <label>Correo
+            <input type="email" name="correo" required />
+          </label>
+          <label>Mensaje
+            <textarea name="mensaje" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn">Enviar</button>
+          <p class="form__msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Café Aurora. Hecho con ☕ y código.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
